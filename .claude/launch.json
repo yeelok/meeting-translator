@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "meeting-translator-test",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "PORT=3125 MEETINGS_DIR=data/test-meetings CAPTURE_OPEN_APP=0 npm start"],
+      "port": 3125
+    }
+  ]
+}

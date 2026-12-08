@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+coverage/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+data/
+/macos/MeetingCapture/.build/
+/macos/MeetingCapture/build/
